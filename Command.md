@@ -1,8 +1,17 @@
-* add
-* display
-* undo
-* delete
-* edit
-* clear
-* search
-* sort
+
+## Command List
+### add
+
+### display
+
+### undo
+
+### delete
+
+### edit
+
+### clear
+
+### search
+
+### sort
