@@ -2,10 +2,12 @@
 # Command List
 ## Add
 ### Example
-Input:\n
+Input:
 _add add #party on 17th of March on 16th of March_
-Output:\n
+
+Output:
 _{(string) add, {(string) add #party on 17th of March, (date) 17th of March, {(string) party}}}_
+
 ## Display
 
 ## Undo
