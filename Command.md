@@ -1,23 +1,26 @@
+# General Structure
+## Command
+## Arguments
 
 # Command List
-## Add
+## AddTaskCommand
 ### Example
-Input:
+**Input:**
 _add add #party on 17th of March on 16th of March_
 
-Output:
-_{(string) add, {(string) add #party on 17th of March, (date) 17th of March, {(string) party}}}_
+**Output:**
+_{(string) add, {(string) add #party on 17th of March, (date) 16th of March, {(string) party}}}_
 
-## Display
+## DisplayTaskCommand
 
-## Undo
+## UndoTaskCommand
 
-## Delete
+## DeleteTaskCommand
 
-## Edit
+## EditTaskCommand
 
-## Clear
+## ClearTaskCommand
 
-## Search
+## SearchTaskCommand
 
-## Sort
+## SortTaskCommand
