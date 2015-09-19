@@ -5,17 +5,17 @@
 # 2. Command List
 ## 2.1 AddTaskCommand
 ### 2.1.1 Example
-**Input:**
-_add #cs2103 #homework on Thursday_
+**Input:** 
+`add #cs2103 #homework on Thursday`
 
 **Output:**
-_{(string) add, {(string) #cs2103 homework, (date) 24th of March, {(string) cs2103, (string) homework}}}_
+`{(string) add, {(string) #cs2103 homework, (date) 24th of March, {(string) cs2103, (string) homework}}}`
 
 **Input:**
-_add add #party on 17th of March on 16th of March_
+`add add #party on 17th of March on 16th of March`
 
 **Output:**
-_{(string) add, {(string) add #party on 17th of March, (date) 16th of March, {(string) party}}}_
+`{(string) add, {(string) add #party on 17th of March, (date) 16th of March, {(string) party}}}`
 
 ## 2.2 DisplayTaskCommand
 
