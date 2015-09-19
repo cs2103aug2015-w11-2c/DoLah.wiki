@@ -6,10 +6,10 @@
 ## 2.1 AddTaskCommand
 ### 2.1.1 Example
 **Input:**
-_add #cs2103 homework on Thursday_
+_add #cs2103 #homework on Thursday_
 
 **Output:**
-_{(string) add, {(string) #cs2103 homework, (date) 24th of March, {(string) cs2103}}}_
+_{(string) add, {(string) #cs2103 homework, (date) 24th of March, {(string) cs2103, (string) homework}}}_
 
 **Input:**
 _add add #party on 17th of March on 16th of March_
