@@ -18,15 +18,38 @@
 `{(string) add, {(string) add #party on 17th of March, (date) 16th of March, {(string) party}}}`
 
 ## 2.2 DisplayTaskCommand
+**Input:**
+`display`
+
+**Output:**
+`{(string) display}`
 
 ## 2.3 UndoTaskCommand
+**Input:**
+
+**Output:**
 
 ## 2.4 DeleteTaskCommand
+**Input:**
+
+**Output:**
 
 ## 2.5 EditTaskCommand
+**Input:**
+
+**Output:**
 
 ## 2.6 ClearTaskCommand
+**Input:**
+
+**Output:**
 
 ## 2.7 SearchTaskCommand
+**Input:**
+
+**Output:**
 
 ## 2.8 SortTaskCommand
+**Input:**
+
+**Output:**
