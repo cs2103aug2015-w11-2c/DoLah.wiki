@@ -26,30 +26,42 @@
 
 ## 2.3 UndoTaskCommand
 **Input:**
+`undo`
 
 **Output:**
+`{(string) display}`
 
 ## 2.4 DeleteTaskCommand
 **Input:**
+`delete 10`
 
 **Output:**
+{(string) delete, {(int) 10}}
 
 ## 2.5 EditTaskCommand
 **Input:**
+`edit 10`
 
 **Output:**
+{(string) edit {(int) 10}}
 
 ## 2.6 ClearTaskCommand
 **Input:**
+`clear`
 
 **Output:**
+{(string) clear}
 
 ## 2.7 SearchTaskCommand
 **Input:**
+`search cs2103'
 
 **Output:**
+{(string) search, {(string) cs2103}}
 
 ## 2.8 SortTaskCommand
 **Input:**
+`sort`
 
 **Output:**
+{(string) sort}
