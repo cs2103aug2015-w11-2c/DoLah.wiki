@@ -36,32 +36,32 @@
 `delete 10`
 
 **Output:**
-{(string) delete, {(int) 10}}
+`{(string) delete, {(int) 10}}`
 
 ## 2.5 EditTaskCommand
 **Input:**
 `edit 10`
 
 **Output:**
-{(string) edit {(int) 10}}
+`{(string) edit {(int) 10}}`
 
 ## 2.6 ClearTaskCommand
 **Input:**
 `clear`
 
 **Output:**
-{(string) clear}
+`{(string) clear}`
 
 ## 2.7 SearchTaskCommand
 **Input:**
 `search cs2103'
 
 **Output:**
-{(string) search, {(string) cs2103}}
+`{(string) search, {(string) cs2103}}`
 
 ## 2.8 SortTaskCommand
 **Input:**
 `sort`
 
 **Output:**
-{(string) sort}
+`{(string) sort}`
