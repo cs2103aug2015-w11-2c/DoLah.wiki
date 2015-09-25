@@ -6,16 +6,16 @@
 ## 2.1 AddTaskCommand
 ### 2.1.1 Example
 **Input:** 
-`add #cs2103 #homework on Thursday`
+`add #cs2103 #homework on Thursday !1`
 
 **Output:**
-`{(string) add, {(string) #cs2103 homework, (date) 24th of March, {(string) cs2103, (string) homework}}}`
+`{(string) add, {(string) #cs2103 homework, (date) 24th of March, {(string) cs2103, (string) homework}, (int) 1}}`
 
 **Input:**
-`add add #party on 17th of March on 16th of March`
+`add add #party on 17th of March on 16th of March !2`
 
 **Output:**
-`{(string) add, {(string) add #party on 17th of March, (date) 16th of March, {(string) party}}}`
+`{(string) add, {(string) add #party on 17th of March, (date) 16th of March, {(string) party}, (int) 2}}`
 
 ## 2.2 DisplayTaskCommand
 **Input:**
