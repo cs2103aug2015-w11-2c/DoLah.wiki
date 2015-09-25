@@ -54,7 +54,7 @@
 
 ## 2.7 SearchTaskCommand
 **Input:**
-`search cs2103'
+`search cs2103`
 
 **Output:**
 `{(string) search, {(string) cs2103}}`
