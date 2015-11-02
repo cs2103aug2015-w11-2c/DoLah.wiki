@@ -1,3 +1,6 @@
+For detailed info, please refer to:
+https://docs.google.com/spreadsheets/d/1SVgIQAdzYruTDUBStrBSJnow2J3s5WoPGCk0NozLZo4/edit?usp=sharing
+
 ## General form
 * `add|name|date`
 * `edit|index|name|date`
