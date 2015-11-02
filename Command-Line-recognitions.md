@@ -46,10 +46,12 @@
 * `on`
 * `from`
 * `between`
+
 ### EVENT SEPARATOR
 * `to`
 * `from*
 * `~`
+
 ### DEADLINE
 * `in`
 * `on`
@@ -72,11 +74,13 @@
 * `12/25/2015`
 * `25-12-2015`
 * `12-25-2015`
+
 ### TIME
 * `6pm`
 * `6:00pm`
 * `18:00`
 * `18:00pm`
+
 ### RELATIVE TIME
 * `today`
 * `tomorrow`
